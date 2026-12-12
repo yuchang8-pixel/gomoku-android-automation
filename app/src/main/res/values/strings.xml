@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">欢乐五子棋助手</string>
+    <string name="accessibility_description">在天天象棋欢乐五子棋界面本地识别15×15棋盘，并只在下方白棋轮到时计算和点击。</string>
+</resources>
