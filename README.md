@@ -1,4 +1,4 @@
-# Gomoku Android Automation
+# Gomoku Android Automation｜欢乐五子棋 Android 自动化系统
 
 An Android vision-based automation system developed and validated for the 欢乐五子棋 interface in 天天象棋.
 
